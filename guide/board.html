@@ -311,8 +311,30 @@ h3 { color: var(--ice-dark); margin-top: 28px; }
 <section class="part"><h2>Доска</h2><div class="board-filters" role="group" aria-label="Фильтр по участнику"><button type="button" data-person-filter="all" aria-pressed="true">Все</button><button type="button" data-person-filter="Богдан" aria-pressed="false">Богдан</button><button type="button" data-person-filter="Леонид" aria-pressed="false">Леонид</button><button type="button" data-person-filter="Георгий" aria-pressed="false">Георгий</button></div>
 <div class="board-filters" role="group" aria-label="Порядок карточек"><button type="button" data-board-sort="new" aria-pressed="true">Сначала новые</button><button type="button" data-board-sort="old" aria-pressed="false">Как раньше</button></div>
 <div class="board-columns"><section class="board-column" data-status="todo">
-  <h3>К выполнению <span class="board-count">14</span></h3>
-  <div class="board-cards"><article class="board-card" id="card-1fb5ba" data-person="Богдан" data-status="todo" data-new-rank="0" data-old-rank="454">
+  <h3>К выполнению <span class="board-count">15</span></h3>
+  <div class="board-cards"><article class="board-card" id="card-123892" data-person="Богдан" data-status="todo" data-new-rank="-1" data-old-rank="463">
+  <h3>У наблюдателя с задержкой исчезает снег, который убирает машина напарника</h3>
+  <p class="board-meta"><span class="person" data-person="Богдан">Богдан</span> <code>123892</code> баг · bug</p>
+  <p class="board-origin">Автор: <span class="board-author" data-author="Пользователь">Пользователь</span> <time datetime="2026-12-04">04.12</time></p>
+  <p class="board-lead">Убрать заметную задержку, с которой наблюдатель видит срез снега за машиной другого игрока в том же забеге.</p>
+
+  <details><summary>Текст</summary><div class="prose"><h2>Что сделать</h2>
+<p>Убрать заметную задержку, с которой наблюдатель видит срез снега за машиной другого игрока в том же забеге.</p>
+<h2>Готово когда</h2>
+<ul>
+<li><input disabled="" type="checkbox"> В Studio с двумя клиентами сняты кадры одного проезда у водителя и наблюдателя и измерена разница во времени появления следа.</li>
+<li><input disabled="" type="checkbox"> На повторном проезде снег у наблюдателя исчезает по мере прохода машины. После остановки за ней не остаются участки, которые пропадают только при догрузке. Итоговый след совпадает у обоих игроков.</li>
+<li><input disabled="" type="checkbox"> В <code>tasks/bugs.md</code> записаны исправление и проверка либо причина <code>wont_fix</code>.</li>
+</ul>
+<h2>Работа</h2>
+<h2>Заметки</h2>
+<ul>
+<li>Журнал: <code>BUG-20261204-001</code>.</li>
+<li>Прежние замеры среза у наблюдателя — в карточке <code>3b2364</code>.</li>
+</ul>
+</div></details>
+</article>
+<article class="board-card" id="card-1fb5ba" data-person="Богдан" data-status="todo" data-new-rank="0" data-old-rank="454">
   <h3>Аналитика туториала: воронка новичка (28 шагов), воронка первой игры, события «застрял», SKIP, выход и своя история игроков</h3>
   <p class="board-meta"><span class="person" data-person="Богдан">Богдан</span> <code>1fb5ba</code> фича · analytics</p>
   <p class="board-origin">Автор: <span class="board-author" data-author="Леонид">Леонид</span> <time datetime="2026-11-27T11:04:12-05:00">27.11 11:04</time></p>
