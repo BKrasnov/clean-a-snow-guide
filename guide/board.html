@@ -311,8 +311,31 @@ h3 { color: var(--ice-dark); margin-top: 28px; }
 <section class="part"><h2>Доска</h2><div class="board-filters" role="group" aria-label="Фильтр по участнику"><button type="button" data-person-filter="all" aria-pressed="true">Все</button><button type="button" data-person-filter="Богдан" aria-pressed="false">Богдан</button><button type="button" data-person-filter="Леонид" aria-pressed="false">Леонид</button><button type="button" data-person-filter="Георгий" aria-pressed="false">Георгий</button></div>
 <div class="board-filters" role="group" aria-label="Порядок карточек"><button type="button" data-board-sort="new" aria-pressed="true">Сначала новые</button><button type="button" data-board-sort="old" aria-pressed="false">Как раньше</button></div>
 <div class="board-columns"><section class="board-column" data-status="todo">
-  <h3>К выполнению <span class="board-count">15</span></h3>
-  <div class="board-cards"><article class="board-card" id="card-123892" data-person="Богдан" data-status="todo" data-new-rank="-1" data-old-rank="463">
+  <h3>К выполнению <span class="board-count">16</span></h3>
+  <div class="board-cards"><article class="board-card" id="card-781a89" data-person="Богдан" data-status="todo" data-new-rank="-2" data-old-rank="464">
+  <h3>В зоне 4 игроков самопроизвольно высаживает из машин</h3>
+  <p class="board-meta"><span class="person" data-person="Богдан">Богдан</span> <code>781a89</code> баг · bug</p>
+  <p class="board-origin">Автор: <span class="board-author" data-author="Пользователь">Пользователь</span> <time datetime="2026-12-04">04.12</time></p>
+  <p class="board-lead">Разобраться, почему в совместном забеге игроков самопроизвольно высаживает из машин. В Pine Ridge это иногда происходило у обоих одновременно, с сообщением «That action could not be completed. Please try again.».</p>
+  <div class="board-shots"><img loading="lazy" src="../art/bugs/781a89-vehicle-ejection-pine-ridge.png" alt=""></div>
+  <details><summary>Текст</summary><div class="prose"><h2>Что сделать</h2>
+<p>Разобраться, почему в совместном забеге игроков самопроизвольно высаживает из машин. В Pine Ridge это иногда происходило у обоих одновременно, с сообщением «That action could not be completed. Please try again.».</p>
+<p><img src="../art/bugs/781a89-vehicle-ejection-pine-ridge.png" alt="Сообщение после самопроизвольной высадки в Pine Ridge"></p>
+<h2>Готово когда</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Проверено в забеге вдвоём в Pine Ridge. При воспроизведении записаны момент высадки на обоих клиентах, маршрут и причина по журналу сервера.</li>
+<li><input disabled="" type="checkbox"> При повторе того же маршрута оба игрока остаются в машинах во время езды и уборки. Выход по команде игрока работает.</li>
+<li><input disabled="" type="checkbox"> В <code>tasks/bugs.md</code> записаны исправление и проверка либо причина <code>wont_fix</code>.</li>
+</ul>
+<h2>Работа</h2>
+<h2>Заметки</h2>
+<ul>
+<li>Журнал: <code>BUG-20261204-002</code>.</li>
+<li>Связанный случай с такой же плашкой после ручного выхода — <code>f213ad</code>.</li>
+</ul>
+</div></details>
+</article>
+<article class="board-card" id="card-123892" data-person="Богдан" data-status="todo" data-new-rank="-1" data-old-rank="463">
   <h3>У наблюдателя с задержкой исчезает снег, который убирает машина напарника</h3>
   <p class="board-meta"><span class="person" data-person="Богдан">Богдан</span> <code>123892</code> баг · bug</p>
   <p class="board-origin">Автор: <span class="board-author" data-author="Пользователь">Пользователь</span> <time datetime="2026-12-04">04.12</time></p>
